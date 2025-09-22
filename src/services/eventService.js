@@ -1,6 +1,6 @@
 // This service handles all event-related API calls
 
-const API_URL = 'http://localhost:8056/api/events';
+const API_URL = `${import.meta.env.VITE_API_URL}/events`;
 
 // Get all events
 export const getAllEvents = async () => {
