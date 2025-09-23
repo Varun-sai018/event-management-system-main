@@ -1,6 +1,6 @@
 // This service handles all event-related API calls
 
-const API_URL = `${import.meta.env.VITE_API_URL}/events`;
+const API_URL = `http://52.23.170.226:8081/api/events`;
 
 // Get all events
 export const getAllEvents = async () => {
